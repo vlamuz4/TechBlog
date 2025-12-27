@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>TechBlog</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/" class="{% if request.path == '/' %}active{% endif %}">Головна</a>
+    <a href="/about/" class="{% if request.path == '/about/' %}active{% endif %}">Про нас</a>
+    <a href="/contact/" class="{% if request.path == '/contact/' %}active{% endif %}">Контакти</a>
+</nav>
+
+<div class="content">
+    {% block content %}
+    {% endblock %}
+</div>
+
+</body>
+</html>
